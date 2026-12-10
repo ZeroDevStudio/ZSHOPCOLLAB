@@ -1,10 +1,15 @@
 # Changelog
 
-## 1.0.0 — Creator Collaboration Launch
+## v1.0.1 — Direct email contact
 
-- Created a dedicated creator-partnership landing page.
-- Explained the one-time custom website benefit and creator-only discount.
-- Added the collaboration process, scope boundaries, creator guidelines, disclosure reminder, FAQ, and application form.
-- Added responsive mobile navigation, scroll progress, and reduced-motion-aware reveal animations.
-- Added email-draft application flow with no server-side collection or storage.
-- Added Netlify configuration, security headers, robots.txt, favicon, and 404 page.
+- Removed the multi-field creator application form.
+- Replaced application actions with direct `mailto:` links to the official ZS XeroShop email.
+- Added an email CTA card with a suggested subject and optional message outline.
+- Updated the process, FAQ, footer, and setup documentation to explain that creators send their own emails.
+- Confirmed there is no form submission, email automation, or application data storage on the static page.
+
+## v1.0.0 — Creator collaboration launch
+
+- Added creator collaboration offer, website scope, review process, creator guidelines, disclosure reminder, FAQ, and responsive white-and-blue layout.
+- Added TikTok, email, and Discord contact links.
+- Added mobile navigation, scroll progress, reveal animations, reduced-motion support, and static hosting configuration.

@@ -1,17 +1,15 @@
 # Creator invitation message
 
-Hi! We're from ZS XeroShop, a small digital studio offering ready-made and custom websites.
+Hi! We're reaching out from **ZS XeroShop**. We create ready-made and custom websites, and we're inviting a small group of creators to explore a possible collaboration.
 
-We're inviting creators to collaborate with us. Selected creators can receive one custom website for their own brand or project at no cost, plus a personal discount on one additional ZS XeroShop order.
+Selected creators may receive **one custom website at no cost**, created for their own creator brand or an agreed project, plus a personal discount on one additional ZS XeroShop order. In return, we'd agree on one short-form video introducing our website and business. We want your genuine style and honest opinion—no scripted praise or promised views.
 
-In return, we'd agree on one short-form video introducing ZS XeroShop and showing our website/business. We want your genuine style and honest opinion—no scripted praise or promised views. We'll confirm the website scope, the discount details, video expectations, and timing in writing before anything starts.
+We'll confirm the website scope, discount details, video expectations, timeline, and permissions in writing before anything starts. Sending an email or discussing the idea does not automatically confirm a partnership.
 
-You can read about the offer and apply here:
-[ADD YOUR DEPLOYED WEBSITE LINK]
+You can read about the offer here:
+https://zerodevstudio.github.io/ZSHOPCOLLAB/
 
-Our TikTok: https://www.tiktok.com/@zshop.zs
-Email: zshop.webdesign@gmail.com
+Interested? **Email us directly at zshop.webdesign@gmail.com** with a short introduction, your creator handle/profile link, your content niche, and the kind of website you'd like. You can write the email yourself—there is no application form.
 
-Thanks for considering it!
-
-— ZS XeroShop
+TikTok: https://www.tiktok.com/@zshop.zs
+Discord: https://discord.gg/rRwFQy3xDY
