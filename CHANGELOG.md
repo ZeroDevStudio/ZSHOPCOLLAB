@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.2 — Gmail compose links
+
+- Updated all email calls-to-action to open Gmail compose in a new browser tab.
+- Pre-filled the ZS XeroShop recipient and creator collaboration subject/body where relevant.
+- Clarified that the visitor must review and press Send; the website does not send or store email.
+
 ## v1.0.1 — Direct email contact
 
 - Removed the multi-field creator application form.

@@ -59,3 +59,7 @@ netlify.toml        Static publish configuration and security headers
 robots.txt          Basic crawler instructions
 assets/favicon.svg  ZS favicon
 ```
+
+## Email button behavior
+
+Email links open Gmail compose in a new browser tab with `zshop.webdesign@gmail.com` pre-filled as the recipient. The visitor must be signed in to Gmail (or sign in when prompted), review the draft, and press **Send**. The site does not send emails automatically or store submissions.
